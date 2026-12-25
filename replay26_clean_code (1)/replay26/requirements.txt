@@ -1,0 +1,5 @@
+moderngl>=5.10
+numpy>=1.26
+Pillow>=10.1
+# Also needed on PATH: ffmpeg
+# Headless Linux also needs EGL, e.g.: apt install libegl1 libgl1-mesa-dri
